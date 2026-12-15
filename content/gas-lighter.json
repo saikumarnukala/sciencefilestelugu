@@ -1,0 +1,35 @@
+{
+  "id": "gas-lighter",
+  "title": "బ్యాటరీ లేకుండా స్పార్క్ ఎలా? | How a Gas Lighter Works #Shorts",
+  "hook": ["బ్యాటరీ లేదు!", "మరి స్పార్క్ ఎలా?"],
+  "chip": "⚡ గ్యాస్ లైటర్ ఎలా పనిచేస్తుంది?",
+  "description": "కిచెన్ గ్యాస్ లైటర్‌లో బ్యాటరీ ఉండదు. మరి ఒక్క క్లిక్‌తో స్పార్క్ ఎలా వస్తుంది? లైటర్‌ని మధ్యకి కోసి 3D లో స్ప్రింగ్, సుత్తి, పీజో క్రిస్టల్ చూసి, క్రిస్టల్‌ని కొడితే వేల వోల్టుల కరెంట్ ఎలా పుడుతుందో తెలుసుకుందాం.\n\nHow does a battery-free kitchen gas lighter make a spark? This original 3D explainer cuts the lighter open to show the spring, the hammer and the piezo crystal, and how striking the crystal separates charges to create thousands of volts that jump the gap at the tip.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #GasLighter #Piezoelectric #HowItWorks #Shorts",
+  "tags": ["gas lighter", "piezo lighter", "piezoelectric effect", "how gas lighter works", "spark", "telugu science", "science files telugu", "how it works telugu", "గ్యాస్ లైటర్", "3d animation"],
+  "scenes": [
+    { "id": "hook",    "shot": "hook",    "text": "ఈ గ్యాస్ లైటర్‌లో బ్యాటరీ లేదు. మరి ఒక్క క్లిక్‌తో స్పార్క్ ఎలా వస్తుంది?" },
+    { "id": "object",  "shot": "object",  "text": "ఇదే మన కిచెన్ గ్యాస్ లైటర్. పట్టుకునే హ్యాండిల్, నొక్కే బటన్, పొడవైన లోహపు గొట్టం. అంతే." },
+    { "id": "cut",     "shot": "cut",     "text": "లోపల ఏముందో చూడటానికి, దీన్ని మధ్యకి కోసి చూద్దాం." },
+    { "id": "parts",   "shot": "parts",   "text": "బటన్ కింద ఒక స్ప్రింగ్, ఒక బరువైన సుత్తి, దాని కింద ఒక చిన్న క్రిస్టల్. ఇదే అసలు హీరో." },
+    { "id": "crystal", "shot": "crystal", "text": "దీన్ని పీజో క్రిస్టల్ అంటారు. దీని ప్రత్యేకత ఏంటంటే, దీన్ని గట్టిగా కొడితే కరెంట్ పుడుతుంది!" },
+    { "id": "wire",    "shot": "wire",    "text": "క్రిస్టల్ నుంచి ఒక తీగ, గొట్టం లోపలగా చివరి దాకా వెళ్తుంది. బయటి లోహపు గొట్టమే రెండో దారి." },
+    { "id": "press",   "shot": "press",   "text": "బటన్ నొక్కితే స్ప్రింగ్ కుదించుకుపోతుంది. సుత్తి వెనక్కి లాగబడుతుంది." },
+    { "id": "snap",    "shot": "snap",    "text": "ఒక పాయింట్ దాటగానే సుత్తి విడుదలై, టక్ మని క్రిస్టల్‌ని బలంగా కొడుతుంది." },
+    { "id": "atoms",   "shot": "atoms",   "text": "ఆ దెబ్బకి క్రిస్టల్ లోపల అణువులు కొంచెం నొక్కబడతాయి. పాజిటివ్, నెగటివ్ ఛార్జీలు రెండు వైపులకి విడిపోతాయి." },
+    { "id": "volt",    "shot": "volt",    "text": "దీంతో ఒక్క క్షణంలో వేల వోల్టుల కరెంట్ పుడుతుంది!" },
+    { "id": "spark",   "shot": "spark",   "text": "ఆ కరెంట్ తీగ ద్వారా చివరికి చేరి, చిన్న గ్యాప్‌లో దూకుతుంది. అదే మనం చూసే స్పార్క్." },
+    { "id": "fire",    "shot": "fire",    "text": "ఆ స్పార్క్ గ్యాస్‌ని తాకగానే, మంట వెలుగుతుంది!" },
+    { "id": "cta",     "shot": "outro",   "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి." }
+  ],
+  "badges": {
+    "crystal": ["💎 పీజో క్రిస్టల్", "#4FD8FF", 0.15],
+    "snap":    ["💥 టక్!", "#ffb020", 0.35],
+    "volt":    ["⚡ 10,000+ వోల్టులు!", "#ff4d5e", 0.2],
+    "fire":    ["🔥 మంట!", "#ff9f43", 0.3]
+  },
+  "labels": {
+    "object":  [["button", "బటన్", 260, -120], ["handle", "హ్యాండిల్", -270, 80], ["tube", "లోహపు గొట్టం", 250, 120]],
+    "parts":   [["spring", "స్ప్రింగ్", 270, -60], ["hammer", "సుత్తి", -270, -30], ["crystal", "క్రిస్టల్", 270, 60]],
+    "wire":    [["wire", "తీగ", 250, 0]],
+    "spark":   [["gap", "గ్యాప్", 230, 150]]
+  }
+}

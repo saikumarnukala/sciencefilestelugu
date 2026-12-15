@@ -1,0 +1,35 @@
+{
+  "id": "ball-pen",
+  "title": "బాల్ పెన్ లోపల ఏముంది? | How a Ball Pen Works #Shorts",
+  "hook": ["బాల్ పెన్", "ఎలా రాస్తుంది?"],
+  "chip": "🖊️ బాల్ పెన్ ఎలా పనిచేస్తుంది?",
+  "description": "రోజూ వాడే బాల్ పెన్ కొనలో ఒక చిన్న ఉక్కు బంతి ఉంటుంది. అది ఎలా తిరుగుతుంది, ఇంకు కాగితం మీదకి ఎలా వస్తుంది, తలకిందులుగా రాస్తే ఎందుకు ఆగిపోతుంది? పెన్ను మధ్యకి కోసి 3D లో చూద్దాం.\n\nHow does a ball pen actually write? This original 3D explainer cuts a pen open to show the refill, the tiny steel ball in its socket, how the rolling ball picks up ink and lays it on paper, and why the air hole and gravity matter.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #BallPen #HowItWorks #Shorts",
+  "tags": ["ball pen", "how ball pen works", "ballpoint pen", "pen refill", "telugu science", "science files telugu", "how it works telugu", "బాల్ పెన్", "3d animation", "everyday science"],
+  "scenes": [
+    { "id": "hook",    "shot": "hook",    "text": "ఈ చిన్న పెన్ను కిలోమీటర్ల పొడవు గీత గీయగలదు! లోపల ఏముంది?" },
+    { "id": "object",  "shot": "object",  "text": "ఇదే మన బాల్ పెన్. బయట ప్లాస్టిక్ బాడీ, లోపల సన్నని రీఫిల్." },
+    { "id": "cut",     "shot": "cut",     "text": "దీన్ని మధ్యకి కోసి లోపల చూద్దాం." },
+    { "id": "refill",  "shot": "refill",  "text": "రీఫిల్ ఒక సన్నని గొట్టం. అందులో చిక్కటి ఇంకు నిండి ఉంటుంది." },
+    { "id": "tip",     "shot": "tip",     "text": "కొన దగ్గర ఒక చిన్న ఉక్కు బంతి ఉంది. ఇసుక రేణువంత చిన్నది." },
+    { "id": "socket",  "shot": "socket",  "text": "ఈ బంతి ఒక గూడులో బిగుసుకుని ఉంటుంది. బయటకు రాదు, కానీ స్వేచ్ఛగా తిరుగుతుంది." },
+    { "id": "roll",    "shot": "roll",    "text": "కాగితం మీద రాస్తుంటే బంతి దొర్లుతుంది. వెనక ఉన్న ఇంకు బంతికి అంటుకుంటుంది." },
+    { "id": "ink",     "shot": "ink",     "text": "బంతి తిరిగి కిందకి రాగానే ఆ ఇంకు కాగితం మీద పడుతుంది. అదే మన గీత." },
+    { "id": "gravity", "shot": "gravity", "text": "ఇంకు కిందకు దిగడానికి గురుత్వాకర్షణ సాయం చేస్తుంది. అందుకే తలకిందులుగా రాస్తే పెన్ను ఆగిపోతుంది." },
+    { "id": "hole",    "shot": "hole",    "text": "పెన్ను మీద చిన్న రంధ్రం గమనించారా? ఇంకు తగ్గే కొద్దీ ఆ ఖాళీలోకి గాలి వెళ్తుంది." },
+    { "id": "seal",    "shot": "seal",    "text": "రాయనప్పుడు బంతే మూతలా పనిచేస్తుంది. ఇంకు ఎండిపోకుండా, కారిపోకుండా ఆపుతుంది." },
+    { "id": "cta",     "shot": "outro",   "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి." }
+  ],
+  "badges": {
+    "tip":     ["⚙️ బంతి ≈ 0.7 mm", "#4FD8FF", 0.25],
+    "gravity": ["⬇️ గురుత్వాకర్షణ", "#ff9f43", 0.15],
+    "hole":    ["💨 గాలి రంధ్రం", "#4FD8FF", 0.2],
+    "seal":    ["🔒 బంతే మూత", "#3ee08f", 0.3]
+  },
+  "labels": {
+    "object": [["body", "బాడీ", -250, 40], ["refill", "రీఫిల్", 250, -80]],
+    "refill": [["ink", "ఇంకు", 240, -60]],
+    "tip":    [["ball", "ఉక్కు బంతి", 230, 120]],
+    "socket": [["socket", "గూడు", -240, -60]],
+    "hole":   [["hole", "రంధ్రం", 240, -60]]
+  }
+}

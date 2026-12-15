@@ -1,0 +1,32 @@
+{
+  "id": "soap",
+  "title": "సబ్బు నూనెను ఎలా తీసేస్తుంది? | How Soap Cleans #Shorts",
+  "hook": ["సబ్బు నూనెను", "ఎలా తీస్తుంది?"],
+  "chip": "🧼 సబ్బు సైన్స్",
+  "description": "నీళ్లతో కడిగితే నూనె పోదు, కానీ సబ్బు వేస్తే మాయం! సబ్బు అణువుకి నీటిని ప్రేమించే తల, నూనెని ప్రేమించే తోక ఉంటాయి. అవి నూనె బిందువుని బంతిలా చుట్టేసే మిసెల్ ఎలా తయారవుతుందో 3D లో చూద్దాం.\n\nWhy can't water alone wash away oil, and how does soap do it? This original 3D explainer zooms into a soap molecule with its water-loving head and oil-loving tail, and shows how hundreds of them wrap oil into micelles that water rinses away.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #Soap #Micelle #HowItWorks #Shorts",
+  "tags": ["how soap works", "soap", "micelle", "soap molecule", "telugu science", "science files telugu", "how it works telugu", "సబ్బు", "3d animation", "chemistry"],
+  "scenes": [
+    { "id": "hook",     "shot": "hook",     "text": "నీళ్లతో కడిగితే నూనె పోదు. సబ్బు వేస్తే మాత్రం మాయం! ఎలా?" },
+    { "id": "object",   "shot": "object",   "text": "నూనె మరక ఉన్న ఒక ప్లేట్. దాని మీద నీళ్లు పోద్దాం." },
+    { "id": "water",    "shot": "water",    "text": "నీళ్లు నూనెను పట్టించుకోవు. నూనె, నీళ్లు ఎప్పుడూ కలవవు." },
+    { "id": "zoom",     "shot": "zoom",     "text": "ఇప్పుడు ఒక్క సబ్బు అణువుని దగ్గరగా చూద్దాం." },
+    { "id": "molecule", "shot": "molecule", "text": "దీనికి ఒక తల, ఒక పొడవాటి తోక. తల నీటిని ప్రేమిస్తుంది, తోక నూనెని ప్రేమిస్తుంది." },
+    { "id": "grab",     "shot": "grab",     "text": "తోకలు నూనెలోకి దూరిపోతాయి. తలలు మాత్రం బయట నీటి వైపే ఉంటాయి." },
+    { "id": "micelle",  "shot": "micelle",  "text": "వందల అణువులు చుట్టూ చేరి నూనె బిందువుని ఒక బంతిలా చుట్టేస్తాయి. దీన్ని మిసెల్ అంటారు." },
+    { "id": "rinse",    "shot": "rinse",    "text": "ఆ బంతి బయట అంతా నీటిని ప్రేమించే తలలే. అందుకే నీళ్లు దాన్ని సులువుగా కొట్టుకుపోతాయి." },
+    { "id": "rub",      "shot": "rub",      "text": "రుద్దినప్పుడు నూనె చిన్న ముక్కలవుతుంది. అందుకే సబ్బు ఇంకా వేగంగా పనిచేస్తుంది." },
+    { "id": "clean",    "shot": "clean",    "text": "నూనె పోయింది, ప్లేట్ మెరుస్తోంది!" },
+    { "id": "cta",      "shot": "outro",    "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి." }
+  ],
+  "badges": {
+    "water":   ["💧 + 🛢️ = ❌", "#ff9f43", 0.2],
+    "micelle": ["⚪ మిసెల్", "#4FD8FF", 0.3],
+    "clean":   ["✨ శుభ్రం!", "#3ee08f", 0.2]
+  },
+  "labels": {
+    "object":   [["oil", "నూనె మరక", 230, -120]],
+    "molecule": [["head", "తల: నీటి ప్రేమ", -230, -40], ["tail", "తోక: నూనె ప్రేమ", 120, 220]],
+    "grab":     [["oilblob", "నూనె", 200, 160]],
+    "micelle":  [["mic", "మిసెల్", 250, -180]]
+  }
+}

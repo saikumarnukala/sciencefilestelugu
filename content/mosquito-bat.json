@@ -1,0 +1,153 @@
+{
+  "id": "mosquito-bat",
+  "title": "దోమల బ్యాట్‌లో అంత కరెంట్ ఎక్కడిది? | How a Mosquito Bat Works #Shorts",
+  "hook": [
+    "దోమల బ్యాట్",
+    "ఎలా పనిచేస్తుంది?"
+  ],
+  "chip": "⚡ దోమల బ్యాట్ సైన్స్",
+  "description": "దోమ తగిలితే టప్! చిన్న బ్యాటరీతో వేల వోల్టుల కరెంట్ ఎలా వస్తుంది? బ్యాట్ హ్యాండిల్ తెరిచి సర్క్యూట్, ట్రాన్స్‌ఫార్మర్, కెపాసిటర్, మూడు పొరల జాలీ 3D లో చూద్దాం.\n\nHow does a mosquito bat turn a small battery into thousands of volts? This original 3D explainer opens the handle to show the oscillator, the step-up transformer, the capacitor and the three-layer mesh, and why the zap is fast but low current.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model. Do not touch the mesh.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #MosquitoBat #Electricity #HowItWorks #Shorts",
+  "tags": [
+    "mosquito bat",
+    "mosquito racket",
+    "how mosquito bat works",
+    "step up transformer",
+    "telugu science",
+    "science files telugu",
+    "how it works telugu",
+    "దోమల బ్యాట్",
+    "3d animation",
+    "electricity"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "shot": "hook",
+      "text": "దోమ తగిలితే టప్! ఈ బ్యాట్‌లో అంత కరెంట్ ఎక్కడిది?"
+    },
+    {
+      "id": "object",
+      "shot": "object",
+      "text": "ఇదే దోమల బ్యాట్. హ్యాండిల్‌లో బ్యాటరీ, పైన మూడు పొరల జాలీ."
+    },
+    {
+      "id": "cut",
+      "shot": "cut",
+      "text": "హ్యాండిల్‌ని తెరిచి లోపల సర్క్యూట్ చూద్దాం."
+    },
+    {
+      "id": "battery",
+      "shot": "battery",
+      "text": "బ్యాటరీ ఇచ్చేది కేవలం మూడు నాలుగు వోల్టులే."
+    },
+    {
+      "id": "oscillator",
+      "shot": "oscillator",
+      "text": "ఈ చిన్న సర్క్యూట్ ఆ కరెంట్‌ని సెకనుకు వేల సార్లు ఆన్, ఆఫ్ చేస్తుంది."
+    },
+    {
+      "id": "transformer",
+      "shot": "transformer",
+      "text": "ఆ కరెంట్ ఒక చిన్న ట్రాన్స్‌ఫార్మర్‌లోకి వెళ్తుంది. కొన్ని చుట్ల నుంచి వేల చుట్లకి, వోల్టేజ్ వందల రెట్లు పెరుగుతుంది."
+    },
+    {
+      "id": "capacitor",
+      "shot": "capacitor",
+      "text": "ఆ హై వోల్టేజ్ ఒక కెపాసిటర్‌లో నిల్వ అవుతుంది. దాదాపు రెండు వేల వోల్టుల దాకా."
+    },
+    {
+      "id": "mesh",
+      "shot": "mesh",
+      "text": "మధ్య జాలీ ఒక వైపు, బయటి రెండు జాలీలు ఇంకో వైపు కలిపి ఉంటాయి."
+    },
+    {
+      "id": "zap",
+      "shot": "zap",
+      "text": "దోమ రెండు జాలీల మధ్య తగలగానే దాని శరీరం గుండా కరెంట్ దూకుతుంది. టప్!"
+    },
+    {
+      "id": "safe",
+      "shot": "safe",
+      "text": "కరెంట్ చాలా తక్కువ, క్షణంలో అయిపోతుంది. అయినా జాలీని మాత్రం తాకకండి!"
+    },
+    {
+      "id": "cta",
+      "shot": "outro",
+      "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి."
+    }
+  ],
+  "badges": {
+    "transformer": [
+      "⬆️ వోల్టేజ్ × వందలు",
+      "#ff9f43",
+      0.35
+    ],
+    "safe": [
+      "⚠️ జాలీని తాకకండి",
+      "#ff5a5a",
+      0.3
+    ]
+  },
+  "labels": {
+    "object": [
+      [
+        "mesh",
+        "జాలీ",
+        250,
+        -140
+      ],
+      [
+        "handle",
+        "హ్యాండిల్",
+        -250,
+        60
+      ]
+    ],
+    "battery": [
+      [
+        "battery",
+        "బ్యాటరీ",
+        240,
+        0
+      ]
+    ],
+    "oscillator": [
+      [
+        "osc",
+        "సర్క్యూట్",
+        -170,
+        -130
+      ]
+    ],
+    "transformer": [
+      [
+        "tr",
+        "ట్రాన్స్‌ఫార్మర్",
+        -120,
+        -230
+      ]
+    ],
+    "capacitor": [
+      [
+        "cap",
+        "కెపాసిటర్",
+        -230,
+        -80
+      ]
+    ],
+    "mesh": [
+      [
+        "mid",
+        "మధ్య జాలీ",
+        150,
+        -170
+      ],
+      [
+        "outer",
+        "బయటి జాలీలు",
+        -120,
+        170
+      ]
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "flask",
+  "title": "ఫ్లాస్క్‌లో టీ ఎందుకు చల్లారదు? | How a Vacuum Flask Works #Shorts",
+  "hook": ["ఫ్లాస్క్‌లో టీ", "ఎందుకు చల్లారదు?"],
+  "chip": "☕ ఫ్లాస్క్ ఎలా పనిచేస్తుంది?",
+  "description": "వేడి టీ ఫ్లాస్క్‌లో పోస్తే గంటల తరబడి వేడిగానే ఉంటుంది. ఎందుకు? ఫ్లాస్క్‌ని మధ్యకి కోసి 3D లో రెండు గోడలు, మధ్యలో వాక్యూమ్, అద్దం లాంటి పూత చూసి, వేడి బయటకు పోయే మూడు దారులనీ ఇది ఎలా మూసేస్తుందో తెలుసుకుందాం.\n\nWhy does tea stay hot in a flask for hours? This original 3D explainer cuts a vacuum flask in half to show the double wall, the vacuum gap and the mirror coating, and how they block conduction, convection and radiation, the three ways heat escapes.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #Flask #VacuumFlask #HowItWorks #Shorts",
+  "tags": ["vacuum flask", "thermos", "how flask works", "heat transfer", "conduction convection radiation", "telugu science", "science files telugu", "how it works telugu", "ఫ్లాస్క్", "3d animation"],
+  "scenes": [
+    { "id": "hook",     "shot": "hook",     "text": "వేడి టీ పోస్తే గంటల తరబడి వేడిగానే! ఈ ఫ్లాస్క్ వేడిని ఎలా బంధిస్తుంది?" },
+    { "id": "object",   "shot": "object",   "text": "ఇదే మన ఫ్లాస్క్. బయట ఒక సీసా, పైన ఒక మూత. చూడటానికి మామూలు సీసాలానే ఉంటుంది." },
+    { "id": "cut",      "shot": "cut",      "text": "కానీ లోపల ఉంది అసలు ట్రిక్. దీన్ని మధ్యకి కోసి చూద్దాం." },
+    { "id": "walls",    "shot": "walls",    "text": "ఇది ఒక్క సీసా కాదు, రెండు సీసాలు. ఒకటి లోపల ఇంకొకటి. మధ్యలో చిన్న ఖాళీ." },
+    { "id": "vacuum",   "shot": "vacuum",   "text": "ఆ ఖాళీలో గాలి కూడా ఉండదు. గాలిని పూర్తిగా తీసేస్తారు. దీన్నే వాక్యూమ్ అంటారు." },
+    { "id": "silver",   "shot": "silver",   "text": "లోపలి గోడలు అద్దంలా మెరుస్తూ ఉంటాయి. ఇది కూడా ఒక కారణంతోనే." },
+    { "id": "cup",      "shot": "cup",      "text": "ముందు మామూలు గ్లాసు చూద్దాం. వేడి మూడు దారుల్లో బయటకు పారిపోతుంది." },
+    { "id": "conduct",  "shot": "conduct",  "text": "మొదటిది తాకడం ద్వారా. వేడి అణువులు పక్క అణువులని తోసి, వేడిని గోడ దాటిస్తాయి." },
+    { "id": "convect",  "shot": "convect",  "text": "రెండోది గాలి ద్వారా. వేడెక్కిన గాలి పైకి లేచి, వేడిని మోసుకుపోతుంది." },
+    { "id": "radiate",  "shot": "radiate",  "text": "మూడోది కిరణాల ద్వారా. కనిపించని వేడి కిరణాలు అన్ని వైపులకీ వెళ్తాయి." },
+    { "id": "block",    "shot": "block",    "text": "ఫ్లాస్క్‌లో వాక్యూమ్ ఉంది కాబట్టి తాకడానికీ, గాలికీ దారి లేదు. అద్దం వేడి కిరణాలని తిరిగి లోపలికే పంపుతుంది." },
+    { "id": "lid",      "shot": "lid",      "text": "పైన మూత ఆవిరిని ఆపుతుంది. అందుకే టీ గంటల తరబడి వేడిగా ఉంటుంది!" },
+    { "id": "cta",      "shot": "outro",    "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి." }
+  ],
+  "badges": {
+    "vacuum":  ["🚫 గాలి లేదు = వాక్యూమ్", "#4FD8FF", 0.2],
+    "conduct": ["1️⃣ తాకడం", "#ff9f43", 0.1],
+    "convect": ["2️⃣ గాలి", "#ff9f43", 0.1],
+    "radiate": ["3️⃣ కిరణాలు", "#ff9f43", 0.1],
+    "block":   ["🛡️ 3 దారులూ బంద్!", "#3ee08f", 0.35]
+  },
+  "labels": {
+    "object":  [["lid", "మూత", 250, -120], ["body", "సీసా", -260, 60]],
+    "walls":   [["outer", "బయటి గోడ", -140, -260], ["inner", "లోపలి గోడ", 140, -260]],
+    "vacuum":  [["gap", "వాక్యూమ్", 170, 200]],
+    "silver":  [["mirror", "అద్దం పూత", 240, -150]],
+    "lid":     [["stopper", "మూత", 240, -100]]
+  }
+}

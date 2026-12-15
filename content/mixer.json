@@ -1,0 +1,144 @@
+{
+  "id": "mixer",
+  "title": "మిక్సీ ఇంత వేగంగా ఎలా రుబ్బుతుంది? | How a Mixer Grinder Works #Shorts",
+  "hook": [
+    "మిక్సీ ఎలా",
+    "రుబ్బుతుంది?"
+  ],
+  "chip": "🌀 మిక్సీ సైన్స్",
+  "description": "నిమిషంలో పప్పు మెత్తని పిండి! మిక్సీ మోటార్ ఎంత వేగంగా తిరుగుతుంది, బ్లేడ్లు ఎలా వంగి ఉంటాయి, జార్‌లో సుడిగుండం ముక్కలను మళ్లీ మళ్లీ బ్లేడ్ల దగ్గరికి ఎలా తెస్తుంది? మిక్సీని మధ్యకి కోసి 3D లో చూద్దాం.\n\nHow does a mixer grinder grind so fast? This original 3D explainer cuts a mixer open to show the motor, the coupler, the angled blades and the vortex that keeps pulling food back down into the blades, plus the ribs on the jar wall.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #MixerGrinder #HowItWorks #Shorts",
+  "tags": [
+    "mixer grinder",
+    "how mixer works",
+    "mixie",
+    "blender",
+    "telugu science",
+    "science files telugu",
+    "how it works telugu",
+    "మిక్సీ",
+    "3d animation",
+    "kitchen science"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "shot": "hook",
+      "text": "నిమిషంలో పప్పు పిండి! మిక్సీ ఇంత వేగంగా ఎలా రుబ్బుతుంది?"
+    },
+    {
+      "id": "object",
+      "shot": "object",
+      "text": "ఇదే మిక్సీ. కింద మోటార్, పైన జార్, లోపల బ్లేడ్లు."
+    },
+    {
+      "id": "cut",
+      "shot": "cut",
+      "text": "దీన్ని మధ్యకి కోసి చూద్దాం."
+    },
+    {
+      "id": "motor",
+      "shot": "motor",
+      "text": "మోటార్ నిమిషానికి దాదాపు ఇరవై వేల సార్లు తిరుగుతుంది."
+    },
+    {
+      "id": "coupler",
+      "shot": "coupler",
+      "text": "ఆ తిరుగుడు ఒక కప్లర్ ద్వారా జార్ అడుగున ఉన్న బ్లేడ్లకి అందుతుంది."
+    },
+    {
+      "id": "blades",
+      "shot": "blades",
+      "text": "బ్లేడ్లు కొన్ని పైకి, కొన్ని కిందకి వంగి ఉంటాయి. కిందవి కోస్తాయి, పైవి కలుపుతాయి."
+    },
+    {
+      "id": "vortex",
+      "shot": "vortex",
+      "text": "వేగంగా తిరిగే బ్లేడ్లు జార్‌లో సుడిగుండం తయారు చేస్తాయి. ముక్కలు గోడల వెంట పైకి లేస్తాయి."
+    },
+    {
+      "id": "down",
+      "shot": "down",
+      "text": "మధ్యలోంచి మళ్లీ కిందకి బ్లేడ్ల దగ్గరికి వస్తాయి. ప్రతి ముక్క మళ్లీ మళ్లీ కోతకి గురవుతుంది."
+    },
+    {
+      "id": "ribs",
+      "shot": "ribs",
+      "text": "జార్ గోడల మీద ఉన్న గీతలు ప్రవాహాన్ని అడ్డుకుని, ముక్కల్ని వెనక్కి తోస్తాయి."
+    },
+    {
+      "id": "fine",
+      "shot": "fine",
+      "text": "కొన్ని సెకన్లలో వేల కోతలు. అందుకే పప్పు మెత్తని పిండి అవుతుంది!"
+    },
+    {
+      "id": "cta",
+      "shot": "outro",
+      "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి."
+    }
+  ],
+  "badges": {
+    "motor": [
+      "⚡ ~20,000 RPM",
+      "#ff9f43",
+      0.2
+    ],
+    "vortex": [
+      "🌀 సుడిగుండం",
+      "#4FD8FF",
+      0.25
+    ],
+    "fine": [
+      "✨ మెత్తని పిండి",
+      "#3ee08f",
+      0.3
+    ]
+  },
+  "labels": {
+    "object": [
+      [
+        "jar",
+        "జార్",
+        -250,
+        -160
+      ],
+      [
+        "base",
+        "మోటార్",
+        250,
+        80
+      ]
+    ],
+    "motor": [
+      [
+        "motor",
+        "మోటార్",
+        -250,
+        0
+      ]
+    ],
+    "coupler": [
+      [
+        "coupler",
+        "కప్లర్",
+        -250,
+        0
+      ]
+    ],
+    "blades": [
+      [
+        "blade",
+        "బ్లేడ్లు",
+        -250,
+        -60
+      ]
+    ],
+    "ribs": [
+      [
+        "rib",
+        "గీతలు",
+        -250,
+        -80
+      ]
+    ]
+  }
+}

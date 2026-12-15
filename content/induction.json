@@ -1,0 +1,31 @@
+{
+  "id": "induction",
+  "title": "మంట లేకుండా వంట ఎలా? | How an Induction Stove Works #Shorts",
+  "hook": ["మంట లేకుండా", "వంట ఎలా?"],
+  "chip": "🧲 ఇండక్షన్ స్టవ్ సైన్స్",
+  "description": "ఇండక్షన్ స్టవ్ మీద మంట ఉండదు, కానీ పాత్రలో పాలు మరుగుతాయి. గాజు కింద రాగి చుట్ట, వేగంగా మారే అయస్కాంత క్షేత్రం, పాత్ర అడుగులో సుడిగుండాల్లా తిరిగే కరెంట్ 3D లో చూద్దాం.\n\nHow does an induction stove cook without a flame? This original 3D explainer looks under the glass at the copper coil and shows the fast changing magnetic field inducing swirling eddy currents that heat the pan itself, and why only magnetic pans work.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #InductionStove #Magnetism #HowItWorks #Shorts",
+  "tags": ["induction stove", "how induction works", "induction cooktop", "eddy currents", "telugu science", "science files telugu", "how it works telugu", "ఇండక్షన్ స్టవ్", "3d animation", "physics"],
+  "scenes": [
+    { "id": "hook",   "shot": "hook",   "text": "స్టవ్ మీద మంట లేదు. కానీ పాత్రలో పాలు మరుగుతున్నాయి! ఎలా?" },
+    { "id": "object", "shot": "object", "text": "ఇదే ఇండక్షన్ స్టవ్. పైన నున్నటి గాజు పలక, దాని మీద ఇనుప పాత్ర." },
+    { "id": "cut",    "shot": "cut",    "text": "గాజు కింద ఏముందో చూద్దాం." },
+    { "id": "coil",   "shot": "coil",   "text": "గాజు కింద ఒక పెద్ద రాగి తీగ చుట్ట ఉంటుంది." },
+    { "id": "ac",     "shot": "ac",     "text": "ఆ చుట్టలో కరెంట్ సెకనుకు ఇరవై వేల సార్లకు పైగా దిశ మార్చుకుంటుంది." },
+    { "id": "field",  "shot": "field",  "text": "దాంతో చుట్ట పైన వేగంగా మారే అయస్కాంత క్షేత్రం ఏర్పడుతుంది." },
+    { "id": "eddy",   "shot": "eddy",   "text": "ఆ క్షేత్రం పాత్ర అడుగులో సుడిగుండాల్లా తిరిగే కరెంట్‌ని పుట్టిస్తుంది." },
+    { "id": "heat",   "shot": "heat",   "text": "ఆ కరెంట్ వల్ల పాత్ర అడుగే వేడెక్కుతుంది. వేడి పాత్రలోనే పుడుతుంది, స్టవ్‌లో కాదు." },
+    { "id": "glass",  "shot": "glass",  "text": "గాజు వేడెక్కేది పాత్ర నుంచి వచ్చే కొద్దిపాటి వేడితోనే." },
+    { "id": "pan",    "shot": "pan",    "text": "అల్యూమినియం, మట్టి పాత్రలు పనిచేయవు. అయస్కాంతం అంటుకునే పాత్రలే కావాలి." },
+    { "id": "cta",    "shot": "outro",  "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి." }
+  ],
+  "badges": {
+    "ac":   ["🔁 20,000+ / సెకను", "#ff9f43", 0.25],
+    "eddy": ["🌀 ఎడ్డీ కరెంట్", "#4FD8FF", 0.25],
+    "pan":  ["🧲 ఇనుప పాత్రలే", "#3ee08f", 0.3]
+  },
+  "labels": {
+    "object": [["glass", "గాజు పలక", -240, 80], ["pan", "ఇనుప పాత్ర", 240, -140]],
+    "coil":   [["coil", "రాగి చుట్ట", 0, 240]],
+    "eddy":   [["base", "పాత్ర అడుగు", 240, -120]]
+  }
+}

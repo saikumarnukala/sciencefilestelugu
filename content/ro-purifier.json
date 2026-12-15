@@ -1,0 +1,149 @@
+{
+  "id": "ro-purifier",
+  "title": "ఆర్వో నీళ్లు ఎలా శుద్ధి అవుతాయి? | How an RO Water Purifier Works #Shorts",
+  "hook": [
+    "ఆర్వో ప్యూరిఫైయర్",
+    "ఎలా పనిచేస్తుంది?"
+  ],
+  "chip": "💧 ఆర్వో సైన్స్",
+  "description": "బోరు నీళ్లు ఆర్వో గుండా వెళ్తే తాగే నీళ్లు ఎలా అవుతాయి? సెడిమెంట్ ఫిల్టర్, కార్బన్ ఫిల్టర్, ఆర్వో పొర, యూవీ లైట్ ఒక్కొక్కటి ఏం చేస్తాయో 3D లో దగ్గరగా చూద్దాం.\n\nHow does an RO water purifier clean water? This original 3D explainer opens the purifier and follows the water through the sediment filter, the carbon filter, the reverse osmosis membrane where only water molecules pass, and the UV lamp.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #ROPurifier #ReverseOsmosis #HowItWorks #Shorts",
+  "tags": [
+    "ro water purifier",
+    "reverse osmosis",
+    "how ro works",
+    "ro membrane",
+    "telugu science",
+    "science files telugu",
+    "how it works telugu",
+    "ఆర్వో",
+    "3d animation",
+    "water purifier"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "shot": "hook",
+      "text": "ఉప్పగా ఉన్న బోరు నీళ్లు, తాగే తియ్యటి నీళ్లుగా! ఆర్వో ఎలా పనిచేస్తుంది?"
+    },
+    {
+      "id": "object",
+      "shot": "object",
+      "text": "ఇదే మన ఇంట్లో వాటర్ ప్యూరిఫైయర్. లోపల వరుసగా ఫిల్టర్లు ఉంటాయి."
+    },
+    {
+      "id": "cut",
+      "shot": "cut",
+      "text": "కవర్ తీసి లోపల చూద్దాం."
+    },
+    {
+      "id": "sediment",
+      "shot": "sediment",
+      "text": "మొదటి ఫిల్టర్ ఇసుక, మట్టి లాంటి పెద్ద కణాలని ఆపుతుంది."
+    },
+    {
+      "id": "carbon",
+      "shot": "carbon",
+      "text": "తర్వాత కార్బన్ ఫిల్టర్ క్లోరిన్‌ని, చెడు వాసనల్ని పీల్చేస్తుంది."
+    },
+    {
+      "id": "zoom",
+      "shot": "zoom",
+      "text": "ఇప్పుడు అసలు హీరో, ఆర్వో పొర. దగ్గరగా చూద్దాం."
+    },
+    {
+      "id": "pores",
+      "shot": "pores",
+      "text": "ఈ పొరలో రంధ్రాలు చాలా చిన్నవి. దాదాపు నీటి అణువులు మాత్రమే దూరగలవు."
+    },
+    {
+      "id": "pressure",
+      "shot": "pressure",
+      "text": "పంపు నీటిని బలంగా తోస్తుంది. నీటి అణువులు పొర దాటి అవతలికి వెళ్తాయి."
+    },
+    {
+      "id": "salt",
+      "shot": "salt",
+      "text": "ఉప్పు, లోహాలు ఆగిపోతాయి. అవి వేస్ట్ నీటితో పాటు బయటకు వెళ్లిపోతాయి."
+    },
+    {
+      "id": "uv",
+      "shot": "uv",
+      "text": "చివరగా యూవీ లైట్ మిగిలిన క్రిముల్ని చంపేస్తుంది. స్వచ్ఛమైన నీళ్లు రెడీ!"
+    },
+    {
+      "id": "cta",
+      "shot": "outro",
+      "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి."
+    }
+  ],
+  "badges": {
+    "sediment": [
+      "1️⃣ ఇసుక, మట్టి",
+      "#ff9f43",
+      0.2
+    ],
+    "carbon": [
+      "2️⃣ క్లోరిన్, వాసన",
+      "#ff9f43",
+      0.2
+    ],
+    "pressure": [
+      "3️⃣ ఆర్వో పొర",
+      "#4FD8FF",
+      0.2
+    ],
+    "uv": [
+      "4️⃣ యూవీ: క్రిములు ✗",
+      "#b48cff",
+      0.25
+    ]
+  },
+  "labels": {
+    "object": [
+      [
+        "body",
+        "ప్యూరిఫైయర్",
+        -240,
+        60
+      ]
+    ],
+    "sediment": [
+      [
+        "sed",
+        "సెడిమెంట్",
+        -240,
+        -80
+      ]
+    ],
+    "carbon": [
+      [
+        "carb",
+        "కార్బన్",
+        240,
+        -80
+      ]
+    ],
+    "zoom": [
+      [
+        "ro",
+        "ఆర్వో పొర",
+        240,
+        -60
+      ]
+    ],
+    "salt": [
+      [
+        "waste",
+        "వేస్ట్ నీళ్లు",
+        -40,
+        300
+      ],
+      [
+        "clean",
+        "శుద్ధ నీళ్లు",
+        40,
+        -300
+      ]
+    ]
+  }
+}

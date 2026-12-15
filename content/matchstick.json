@@ -1,0 +1,32 @@
+{
+  "id": "matchstick",
+  "title": "అగ్గిపుల్ల ఎలా వెలుగుతుంది? | How a Matchstick Lights #Shorts",
+  "hook": ["అగ్గిపుల్ల", "ఎలా వెలుగుతుంది?"],
+  "chip": "🔥 అగ్గిపుల్ల సైన్స్",
+  "description": "ఒక్క గీతతో అగ్గిపుల్ల ఎలా మండుతుంది? పుల్ల తలలో ఏముంది, పెట్టె పక్కన గరుకు పట్టీలో ఏముంది, రెండూ కలిస్తేనే మంట ఎందుకు వస్తుంది? 3D లో దగ్గరగా చూద్దాం.\n\nHow does a safety match light with one strike? This original 3D explainer zooms into the match head and the striker strip to show friction heat, red phosphorus, potassium chlorate releasing oxygen and sulfur catching fire, and why it is called a safety match.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #Matchstick #Chemistry #HowItWorks #Shorts",
+  "tags": ["matchstick", "how matches work", "safety match", "red phosphorus", "telugu science", "science files telugu", "how it works telugu", "అగ్గిపుల్ల", "3d animation", "chemistry"],
+  "scenes": [
+    { "id": "hook",    "shot": "hook",    "text": "ఒక్క గీతతో మంట! అగ్గిపుల్ల ఎలా వెలుగుతుంది?" },
+    { "id": "object",  "shot": "object",  "text": "ఇదే అగ్గిపెట్టె. లోపల పుల్లలు, పక్కన గరుకు పట్టీ." },
+    { "id": "head",    "shot": "head",    "text": "పుల్ల తలలో పొటాషియం క్లోరేట్ అనే రసాయనం, సల్ఫర్, గాజు పొడి ఉంటాయి." },
+    { "id": "strip",   "shot": "strip",   "text": "పెట్టె పక్కన ఉన్న పట్టీలో ఎర్ర ఫాస్ఫరస్, గాజు పొడి ఉంటాయి." },
+    { "id": "rub",     "shot": "rub",     "text": "పుల్లని గీస్తే, గాజు పొడి రాపిడి వల్ల వేడి పుడుతుంది." },
+    { "id": "spark",   "shot": "spark",   "text": "ఆ వేడికి కొంచెం ఎర్ర ఫాస్ఫరస్ పుల్ల తలకి అంటుకుని, వెంటనే నిప్పు రవ్వలా మండుతుంది." },
+    { "id": "oxygen",  "shot": "oxygen",  "text": "ఆ రవ్వ పొటాషియం క్లోరేట్‌ని వేడి చేస్తుంది. అది ఆక్సిజన్ విడుదల చేస్తుంది." },
+    { "id": "sulfur",  "shot": "sulfur",  "text": "ఆ ఆక్సిజన్‌తో సల్ఫర్ భగ్గున మండుతుంది. అందుకే ఆ ఘాటు వాసన." },
+    { "id": "wood",    "shot": "wood",    "text": "తల మంట చెక్కకి అంటుకుంటుంది. పుల్ల మీద మైనం పూత మంటను నిలబెడుతుంది." },
+    { "id": "safety",  "shot": "safety",  "text": "ఫాస్ఫరస్ పెట్టె మీద, క్లోరేట్ పుల్ల మీద. రెండూ కలిస్తేనే మంట. అందుకే వీటిని సేఫ్టీ మ్యాచెస్ అంటారు." },
+    { "id": "cta",     "shot": "outro",   "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి." }
+  ],
+  "badges": {
+    "rub":    ["🔥 రాపిడి = వేడి", "#ff9f43", 0.2],
+    "oxygen": ["O₂ విడుదల", "#4FD8FF", 0.2],
+    "safety": ["🛡️ సేఫ్టీ మ్యాచ్", "#3ee08f", 0.35]
+  },
+  "labels": {
+    "object": [["box", "అగ్గిపెట్టె", -250, 60], ["strip", "గరుకు పట్టీ", 250, -120]],
+    "head":   [["kclo3", "పొటాషియం క్లోరేట్", -200, -200], ["sulfur", "సల్ఫర్", 230, -120], ["glass", "గాజు పొడి", 200, 160]],
+    "strip":  [["phos", "ఎర్ర ఫాస్ఫరస్", 0, -260]],
+    "wood":   [["wax", "మైనం పూత", 240, 60]]
+  }
+}

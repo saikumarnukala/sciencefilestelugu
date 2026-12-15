@@ -1,0 +1,37 @@
+{
+  "id": "pressure-cooker",
+  "title": "కుక్కర్ విజిల్ ఎందుకు వస్తుంది? | How a Pressure Cooker Works #Shorts",
+  "hook": ["కుక్కర్ విజిల్", "ఎందుకు వస్తుంది?"],
+  "chip": "🍲 ప్రెషర్ కుక్కర్ ఎలా పనిచేస్తుంది?",
+  "description": "రోజూ వినే కుక్కర్ విజిల్ వెనక ఉన్న సైన్స్ ఏంటి? గాస్కెట్, వెయిట్ వాల్వ్, సేఫ్టీ వాల్వ్ — ఒక్కో భాగం 3D లో చూసి, ప్రెషర్ పెరిగితే నీళ్ళు 100°C కాదు దాదాపు 120°C దగ్గర ఎలా మరుగుతాయో, అందుకే వంట ఎందుకు త్వరగా అవుతుందో తెలుసుకుందాం.\n\nWhy does a pressure cooker whistle, and why does it cook so fast? This original 3D explainer cuts a cooker in half to show the gasket, the weight valve and the safety valve, then shows how trapped steam raises the pressure and the boiling point of water to about 120°C.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #PressureCooker #HowItWorks #TeluguScience #Shorts",
+  "tags": ["pressure cooker", "cooker whistle", "how pressure cooker works", "boiling point", "telugu science", "science files telugu", "how it works telugu", "3d animation", "కుక్కర్", "ప్రెషర్ కుక్కర్"],
+  "scenes": [
+    { "id": "hook",    "shot": "kitchen", "text": "కుక్కర్ విజిల్ ఎందుకు వస్తుంది? అసలు కుక్కర్‌లో వంట ఇంత త్వరగా ఎలా అయిపోతుంది?" },
+    { "id": "object",  "shot": "object",  "text": "ఇదే మన ప్రెషర్ కుక్కర్. ఒక గిన్నె, గట్టిగా మూసుకునే మూత, పైన ఈ బరువైన విజిల్. చూడటానికి చాలా సింపుల్." },
+    { "id": "cut",     "shot": "cut",     "text": "కానీ లోపల అసలు మ్యాజిక్ ఉంది. దీన్ని మధ్యకి కోసి చూద్దాం." },
+    { "id": "gasket",  "shot": "gasket",  "text": "మూత అంచులో ఒక రబ్బరు గాస్కెట్ ఉంటుంది. మూత మూయగానే ఇది గట్టిగా అదిమి, ఆవిరి బయటకు పోకుండా సీల్ చేస్తుంది." },
+    { "id": "vent",    "shot": "vent",    "text": "మూత మధ్యలో ఒక సన్నని గొట్టం. దాని మీద ఈ విజిల్ బరువు కూర్చుంటుంది. ఇదే లోపలి ప్రెషర్‌ని కంట్రోల్ చేసే వాల్వ్." },
+    { "id": "safety",  "shot": "safety",  "text": "పక్కన ఇంకో చిన్న భాగం, సేఫ్టీ వాల్వ్. విజిల్ దారి మూసుకుపోతే, ఇది కరిగి ఆవిరిని బయటకు వదిలి ప్రమాదం ఆపుతుంది." },
+    { "id": "openpot", "shot": "openpot", "text": "ముందు మామూలు గిన్నె చూద్దాం. మూత లేకుంటే నీళ్ళు వంద డిగ్రీల దగ్గరే మరుగుతాయి. ఎంత మంట పెట్టినా అంతకు మించి వేడెక్కవు." },
+    { "id": "sealed",  "shot": "sealed",  "text": "కానీ కుక్కర్ మూసి ఉంది. ఆవిరి బయటకు పోలేదు. లోపల ఆవిరి పెరిగే కొద్దీ ప్రెషర్ పెరుగుతుంది." },
+    { "id": "boil",    "shot": "boil",    "text": "ప్రెషర్ పెరిగితే నీళ్ళు మరిగే ఉష్ణోగ్రత కూడా పెరుగుతుంది. దాదాపు నూట ఇరవై డిగ్రీల వరకు!" },
+    { "id": "whistle", "shot": "whistle", "text": "ప్రెషర్ విజిల్ బరువుని మించగానే, అది పైకి లేస్తుంది. ఆవిరి ఒక్కసారిగా దూసుకొచ్చి, విజిల్ మోగుతుంది!" },
+    { "id": "drop",    "shot": "drop",    "text": "ఆవిరి బయటకు పోగానే ప్రెషర్ తగ్గి, బరువు మళ్ళీ కిందకి దిగుతుంది. ఇలా మళ్ళీ మళ్ళీ జరుగుతుంది, అందుకే ఎన్నో విజిల్స్." },
+    { "id": "fast",    "shot": "fast",    "text": "ఎక్కువ వేడి అంటే వేగంగా వంట. అందుకే పప్పు, అన్నం చాలా తక్కువ సమయంలోనే ఉడికిపోతాయి." },
+    { "id": "cta",     "shot": "outro",   "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి." }
+  ],
+  "badges": {
+    "openpot": ["మూత లేదు = 100°C", "#ff9f43", 0.25],
+    "sealed":  ["🔒 ఆవిరి బంధించబడింది", "#4FD8FF", 0.2],
+    "boil":    ["🔥 120°C!", "#ff4d5e", 0.45],
+    "whistle": ["📢 విజిల్!", "#ffb020", 0.35],
+    "fast":    ["⏱️ వేగంగా వంట", "#3ee08f", 0.1]
+  },
+  "labels": {
+    "object":  [["weightTop", "విజిల్", 260, -120], ["lidTop", "మూత", -280, -160], ["bodySide", "గిన్నె", -250, 150]],
+    "gasket":  [["gasket", "గాస్కెట్", -60, -300]],
+    "vent":    [["pipe", "గొట్టం", -300, 60], ["weight", "విజిల్ బరువు", 120, -300]],
+    "safety":  [["safety", "సేఫ్టీ వాల్వ్", 60, -300]],
+    "sealed":  [["steam", "ఆవిరి", 240, -240]]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "hand-pump",
+  "title": "చేతి పంపు నీళ్లను ఎలా లాగుతుంది? | How a Hand Pump Works #Shorts",
+  "hook": ["చేతి పంపు", "ఎలా పనిచేస్తుంది?"],
+  "chip": "💧 చేతి పంపు సైన్స్",
+  "description": "హ్యాండిల్ నొక్కితే భూమి లోపల నుంచి నీళ్లు పైకి ఎలా వస్తాయి? ఊరి చేతి పంపుని, భూమిని మధ్యకి కోసి 3D లో ప్లంజర్, రెండు వాల్వులు ఎలా తెరుచుకుంటాయో, మూసుకుంటాయో చూద్దాం.\n\nHow does a village hand pump lift water from deep underground? This original 3D explainer cuts the pump and the ground open to show the long rod, the cylinder, the plunger and the two one-way valves, stroke by stroke.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #HandPump #HowItWorks #Shorts",
+  "tags": ["hand pump", "how hand pump works", "borewell hand pump", "india mark 2", "telugu science", "science files telugu", "how it works telugu", "చేతి పంపు", "3d animation", "physics"],
+  "scenes": [
+    { "id": "hook",    "shot": "hook",    "text": "హ్యాండిల్ కిందకు నొక్కితే భూమి లోపల నుంచి నీళ్లు పైకి! ఎలా?" },
+    { "id": "object",  "shot": "object",  "text": "ఇదే మన ఊరి చేతి పంపు. పైన హ్యాండిల్, కింద భూమి లోపలికి పొడవైన పైపు." },
+    { "id": "cut",     "shot": "cut",     "text": "భూమిని, పైపుని మధ్యకి కోసి చూద్దాం." },
+    { "id": "parts",   "shot": "parts",   "text": "పైపు అడుగున ఒక సిలిండర్. అందులో పైకీ కిందకీ కదిలే ప్లంజర్, రెండు వాల్వులు." },
+    { "id": "handle",  "shot": "handle",  "text": "హ్యాండిల్ కిందకు నొక్కితే, పొడవాటి రాడ్ ప్లంజర్‌ని పైకి లాగుతుంది." },
+    { "id": "up",      "shot": "up",      "text": "ప్లంజర్ పైకి వెళ్తే కింద ఖాళీ ఏర్పడుతుంది. అడుగు వాల్వ్ తెరుచుకుని నీళ్లు సిలిండర్‌లోకి వస్తాయి." },
+    { "id": "down",    "shot": "down",    "text": "హ్యాండిల్ పైకి లేపితే ప్లంజర్ కిందకు దిగుతుంది. అడుగు వాల్వ్ మూసుకుంటుంది, ప్లంజర్ వాల్వ్ తెరుచుకుని నీళ్లు దాని పైకి వెళ్తాయి." },
+    { "id": "lift",    "shot": "lift",    "text": "మళ్లీ నొక్కితే ఆ నీళ్లన్నీ పైకి లేస్తాయి. ప్రతి స్ట్రోక్‌కి కొంచెం కొంచెం పైకి." },
+    { "id": "spout",   "shot": "spout",   "text": "పైపు నిండగానే నీళ్లు మూతి నుంచి బయటకు వస్తాయి!" },
+    { "id": "lever",   "shot": "lever",   "text": "హ్యాండిల్ ఒక లివర్. తక్కువ బలంతో బరువైన నీటి స్తంభాన్ని ఎత్తుతాం." },
+    { "id": "cta",     "shot": "outro",   "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి." }
+  ],
+  "badges": {
+    "up":    ["⬆️ అడుగు వాల్వ్ తెరుచుకుంది", "#4FD8FF", 0.3],
+    "down":  ["⬇️ ప్లంజర్ వాల్వ్ తెరుచుకుంది", "#ff9f43", 0.3],
+    "lever": ["💪 లివర్ శక్తి", "#3ee08f", 0.2]
+  },
+  "labels": {
+    "object": [["handle", "హ్యాండిల్", 240, -120], ["spout", "మూతి", -240, 60]],
+    "parts":  [["cyl", "సిలిండర్", 250, 0], ["plunger", "ప్లంజర్", -260, -80], ["foot", "అడుగు వాల్వ్", 230, 170]],
+    "handle": [["rod", "రాడ్", 230, 0]]
+  }
+}

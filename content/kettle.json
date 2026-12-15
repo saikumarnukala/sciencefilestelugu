@@ -1,0 +1,136 @@
+{
+  "id": "kettle",
+  "title": "కెటిల్ దానంతట అదే ఎలా ఆగుతుంది? | How an Electric Kettle Switches Off #Shorts",
+  "hook": [
+    "కెటిల్ ఎలా",
+    "ఆటోమేటిగ్గా ఆగుతుంది?"
+  ],
+  "chip": "🫖 కెటిల్ సైన్స్",
+  "description": "నీళ్లు మరగగానే ఎలక్ట్రిక్ కెటిల్ దానంతట అదే ఆగిపోతుంది. ఎవరు ఆపుతారు? కెటిల్‌ని మధ్యకి కోసి హీటింగ్ కాయిల్, ఆవిరి గొట్టం, రెండు లోహాల బైమెటల్ పలక టక్ అని ఎలా వంగుతుందో 3D లో చూద్దాం.\n\nHow does an electric kettle switch itself off when the water boils? This original 3D explainer cuts a kettle open to show the heating element, the steam tube and the bimetallic disc that snaps when hot and flips the switch.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #ElectricKettle #Bimetal #HowItWorks #Shorts",
+  "tags": [
+    "electric kettle",
+    "how kettle works",
+    "bimetallic strip",
+    "kettle auto off",
+    "telugu science",
+    "science files telugu",
+    "how it works telugu",
+    "కెటిల్",
+    "3d animation",
+    "physics"
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "shot": "hook",
+      "text": "నీళ్లు మరగగానే కెటిల్ దానంతట అదే ఆగిపోతుంది. ఎవరు ఆపుతారు?"
+    },
+    {
+      "id": "object",
+      "shot": "object",
+      "text": "ఇదే ఎలక్ట్రిక్ కెటిల్. కింద బేస్, హ్యాండిల్ దగ్గర స్విచ్."
+    },
+    {
+      "id": "cut",
+      "shot": "cut",
+      "text": "దీన్ని మధ్యకి కోసి చూద్దాం."
+    },
+    {
+      "id": "heater",
+      "shot": "heater",
+      "text": "అడుగున ఒక హీటింగ్ కాయిల్. కరెంట్ వెళ్తే అది ఎర్రగా వేడెక్కుతుంది."
+    },
+    {
+      "id": "boil",
+      "shot": "boil",
+      "text": "నీళ్లు వేడెక్కి, బుడగలు వచ్చి మరుగుతాయి. ఆవిరి పైకి లేస్తుంది."
+    },
+    {
+      "id": "tube",
+      "shot": "tube",
+      "text": "ఆ ఆవిరి ఒక చిన్న గొట్టం గుండా స్విచ్ దగ్గరికి వెళ్తుంది."
+    },
+    {
+      "id": "bimetal",
+      "shot": "bimetal",
+      "text": "అక్కడ ఒక చిన్న గుండ్రటి పలక ఉంది. రెండు వేర్వేరు లోహాలు అతికించి చేసింది."
+    },
+    {
+      "id": "bend",
+      "shot": "bend",
+      "text": "వేడికి ఒక లోహం ఎక్కువ, ఇంకోటి తక్కువ సాగుతుంది. అందుకే పలక ఒక్కసారిగా టక్ అని వంగుతుంది."
+    },
+    {
+      "id": "click",
+      "shot": "click",
+      "text": "ఆ దెబ్బకి స్విచ్ పైకి లేచి కరెంట్ కట్ అవుతుంది. కెటిల్ ఆగిపోతుంది!"
+    },
+    {
+      "id": "reset",
+      "shot": "reset",
+      "text": "చల్లారగానే పలక మళ్లీ మామూలు ఆకారానికి వస్తుంది. మళ్లీ వాడటానికి రెడీ."
+    },
+    {
+      "id": "cta",
+      "shot": "outro",
+      "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి."
+    }
+  ],
+  "badges": {
+    "boil": [
+      "🌡️ 100°C",
+      "#ff9f43",
+      0.3
+    ],
+    "bend": [
+      "🔁 బైమెటల్",
+      "#4FD8FF",
+      0.25
+    ],
+    "click": [
+      "⏻ కరెంట్ కట్!",
+      "#3ee08f",
+      0.3
+    ]
+  },
+  "labels": {
+    "object": [
+      [
+        "switch",
+        "స్విచ్",
+        240,
+        -100
+      ],
+      [
+        "base",
+        "బేస్",
+        -240,
+        80
+      ]
+    ],
+    "heater": [
+      [
+        "coil",
+        "హీటింగ్ కాయిల్",
+        0,
+        220
+      ]
+    ],
+    "tube": [
+      [
+        "tube",
+        "ఆవిరి గొట్టం",
+        -260,
+        -60
+      ]
+    ],
+    "bimetal": [
+      [
+        "disc",
+        "బైమెటల్ పలక",
+        -260,
+        -150
+      ]
+    ]
+  }
+}

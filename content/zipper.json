@@ -1,0 +1,36 @@
+{
+  "id": "zipper",
+  "title": "జిప్ ఎలా మూసుకుంటుంది? | How a Zipper Works #Shorts",
+  "hook": ["జిప్ ఎలా", "మూసుకుంటుంది?"],
+  "chip": "🤐 జిప్ ఎలా పనిచేస్తుంది?",
+  "description": "రోజూ వాడే జిప్ లోపల ఏం జరుగుతుంది? పళ్ళు, Y ఆకారంలో ఉండే స్లైడర్ — 3D లో దగ్గరగా చూసి, చిన్న చిన్న హుక్స్ ఒకదానిలో ఒకటి ఎలా లాక్ అవుతాయో, మళ్ళీ ఎలా విడిపోతాయో తెలుసుకుందాం.\n\nHow does a zipper actually lock? This original 3D explainer zooms into the teeth and the Y-shaped slider to show how each hook and hollow snap together, and how the wedge inside the slider pries them apart again.\n\nNarrated in Telugu. Original Three.js models and animation sequenced in Remotion. Simplified educational model.\n\nతర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి.\n\n#ScienceFilesTelugu #Zipper #HowItWorks #TeluguScience #Shorts",
+  "tags": ["zipper", "how zipper works", "zip", "zipper mechanism", "telugu science", "science files telugu", "how it works telugu", "3d animation", "జిప్", "జిప్ ఎలా పనిచేస్తుంది"],
+  "scenes": [
+    { "id": "hook",    "shot": "hook",    "text": "రోజూ వాడే జిప్. ఒక్క లాగుతో ఎలా మూసుకుంటుంది? మళ్ళీ ఎలా తెరుచుకుంటుంది?" },
+    { "id": "object",  "shot": "object",  "text": "ఇదే జిప్. రెండు వైపులా గుడ్డ పట్టీలు, వాటి మీద వరుసగా పళ్ళు, మధ్యలో ఒక స్లైడర్. అంతే." },
+    { "id": "teeth",   "shot": "teeth",   "text": "ఒక్క పన్ను దగ్గరగా చూద్దాం. పైన ఒక ఉబ్బెత్తు హుక్, కింద ఒక గుంట. ప్రతి పన్నూ ఇలాగే ఉంటుంది." },
+    { "id": "stagger", "shot": "stagger", "text": "కానీ ఒక చిన్న ట్రిక్ ఉంది. రెండు వైపుల పళ్ళు ఎదురెదురుగా కాదు, సగం పన్ను తేడాతో అమర్చి ఉంటాయి." },
+    { "id": "slider",  "shot": "slider",  "text": "ఇప్పుడు స్లైడర్. పైనుంచి చూస్తే ఇది Y ఆకారంలో ఉంటుంది. పైన రెండు దారులు, కింద ఒకే దారి." },
+    { "id": "wedge",   "shot": "wedge",   "text": "లోపల మధ్యలో ఒక చీలిక లాంటి భాగం ఉంటుంది. ఇదే జిప్ తెరవడానికి అసలు రహస్యం." },
+    { "id": "close",   "shot": "close",   "text": "స్లైడర్ పైకి లాగితే, రెండు వైపుల పళ్ళు ఒక వాలుగా దగ్గరకు నెట్టబడతాయి." },
+    { "id": "lock",    "shot": "lock",    "text": "ఒక పన్ను హుక్, ఎదురు పన్ను గుంటలోకి దూరి లాక్ అవుతుంది. అలా ఒకదాని తర్వాత ఒకటి, జిప్పులా మూసుకుపోతాయి." },
+    { "id": "strong",  "shot": "strong",  "text": "పక్కకి లాగినా విడిపోవు. ఎందుకంటే ప్రతి హుక్ రెండు పళ్ళ మధ్య గట్టిగా ఇరుక్కుని ఉంటుంది." },
+    { "id": "open",    "shot": "open",    "text": "కిందకు లాగితే, ఆ చీలిక మధ్యలోకి దూరి పళ్ళని ఒక్కొక్కటిగా విడదీస్తుంది. ఒక్కసారిగా కాదు, ఒక్కో పన్ను." },
+    { "id": "stop",    "shot": "stop",    "text": "చివర్లో ఉండే ఈ చిన్న స్టాపర్లు, స్లైడర్ బయటకు జారిపోకుండా ఆపుతాయి." },
+    { "id": "cta",     "shot": "outro",   "text": "తర్వాత ఏ వస్తువు లోపల చూడాలనుంది? కామెంట్స్‌లో చెప్పండి." }
+  ],
+  "badges": {
+    "stagger": ["½ పన్ను తేడా", "#ff9f43", 0.55],
+    "close":   ["⬆️ మూయడం", "#3ee08f", 0.15],
+    "lock":    ["🔒 లాక్!", "#3ee08f", 0.3],
+    "strong":  ["💪 గట్టిగా", "#4FD8FF", 0.2],
+    "open":    ["⬇️ తెరవడం", "#ff4d5e", 0.15]
+  },
+  "labels": {
+    "object":  [["tapeL", "గుడ్డ పట్టీ", -40, -190], ["slider", "స్లైడర్", 260, -160], ["teethR", "పళ్ళు", 250, -60]],
+    "teeth":   [["hook", "హుక్", 250, -200], ["hollow", "గుంట", 250, 180]],
+    "slider":  [["mouthL", "రెండు దారులు", 60, -220], ["throat", "ఒకే దారి", 230, 120]],
+    "wedge":   [["wedge", "చీలిక", 260, -220]],
+    "stop":    [["stopTop", "స్టాపర్", 250, 170], ["stopBottom", "స్టాపర్", 290, 80]]
+  }
+}
