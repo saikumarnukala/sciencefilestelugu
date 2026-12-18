@@ -33,3 +33,20 @@ To re-voice one scene, delete `public/<id>/<scene>.wav`.
 1. Copy `content/pin-lock.json` and write the scenes: Telugu `text`, a `shot` name, plus `hook`, `chip`, `badges` and `labels`.
 2. Add `src/topics/<topic>/` with a `state.ts` (camera shots, motion over time, label anchors, SFX timeline) and a 3D scene component.
 3. Point `src/timeline.ts`, `Main.tsx` and `Root.tsx` at it.
+
+## Render on a Mac (Apple Silicon)
+
+```bash
+npm install                      # once per machine
+REMOTION_HQ=1 npx remotion render src/index.ts <Comp> out/<id>.mp4 --concurrency=8 --hardware-acceleration=if-possible
+```
+
+- **Windows-only flag:** drop `--gl=angle` on the Mac.
+- **`REMOTION_HQ=1`:** turns on high-quality graphics: full-resolution ambient occlusion and depth of field, 4096 shadow maps and softer shadows.
+- **Without the flag:** the default stays fast, for the Windows PC.
+- **Graphics stack:** lives in `src/common/Stage.tsx`:
+  - soft shadows
+  - auto-focus depth of field on the camera target
+  - ACES tone mapping
+  - a light colour grade
+- **A/B test stills:** `REMOTION_DBG="nograde,nodof,noao"` switches parts off.
